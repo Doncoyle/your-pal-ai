@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "speech_enabled": true,
+  "language_mode": "auto",
+  "personality": "Friendly Companion",
+  "custom_personality": "",
+  "answer_style": "balanced",
+  "theme": "dark",
+  "ollama_url": "http://localhost:11434",
+  "model": "qwen2.5",
+  "ollama_connect_timeout": 3,
+  "ollama_read_timeout": 120,
+  "logo_path": "assets/branding/pal_wordmark_64.png"
+}

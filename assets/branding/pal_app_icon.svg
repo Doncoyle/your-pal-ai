@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Pal app icon</title>
+  <defs>
+    <linearGradient id="dot-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#0B1020"/>
+  <path fill="#F1F5F9" fill-rule="evenodd" d="M67 205V51h69c51 0 80 24 80 66s-29 66-80 66h-24v22H67zm45-109v66h24c24 0 36-10 36-33s-12-33-36-33h-24z"/>
+  <circle cx="202" cy="187" r="18" fill="url(#dot-gradient)"/>
+</svg>
